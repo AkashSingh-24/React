@@ -1,0 +1,20 @@
+.head{
+  background-color: lightseagreen;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  margin: 5px;
+  
+}
+
+.btn{
+  background-color: yellow;
+  width: 50px;
+  height: 30px;
+  color: black;
+}
+.logo {
+  text-decoration: underline;
+  color: blueviolet;
+}
